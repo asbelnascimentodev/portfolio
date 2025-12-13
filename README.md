@@ -51,7 +51,7 @@ Instituições: **Amazon AWS, Alura, DIO, Santander**.
 ## 🚀 Visualização
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/asbelnascimentodev/seu-repositorio.git
 # Abra o arquivo index.html
 ```
 
