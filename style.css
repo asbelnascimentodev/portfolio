@@ -1,0 +1,615 @@
+/* Reset Básico para melhor consistência */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif; /* Usei Montserrat para um toque moderno */
+}
+
+/* Variáveis CSS (opcional, mas útil para cores) */
+:root {
+    --cor-principal: #3498db; /* Azul */
+    --cor-secundaria: #2c3e50; /* Azul Escuro */
+    --cor-fundo: #f4f4f4; /* Cinza Claro */
+    --cor-texto: #333;
+    --cor-destaque: #e74c3c; /* Vermelho para destaque, opcional */
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    scroll-behavior: smooth; /* Rolagem suave ao clicar nos links */
+}
+
+/* Estilo do Cabeçalho e Navegação */
+header {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 1rem 0;
+    position: sticky; /* Menu fixo no topo ao rolar */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px var(--cor-principal);
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 18px; /* Aumentado o espaçamento */
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em; /* Tamanho da fonte ligeiramente maior */
+    transition: color 0.1s ease-in-out, transform 0.1s ease-in-out; /* Adicionado transform */
+}
+
+nav ul li a:hover {
+    color: var(--cor-secundaria); /* Muda a cor ao passar o mouse */
+    transform: translateY(-2px); /* Animação leve ao passar o mouse */
+}
+
+/* Estilo Geral das Seções */
+.secao {
+    padding: 100px 20px;
+    text-align: center;
+    min-height: 80vh; /* Ocupa a maior parte da altura da tela */
+    display: flex; /* Para centralizar o conteúdo */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1, h2 {
+    color: var(--cor-secundaria);
+    margin-bottom: 25px;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    color: var(--cor-principal);
+}
+
+.secao p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: 1.1em;
+}
+
+
+/* Estilo Específico da Home */
+#home {
+    background: linear-gradient(to right, var(--cor-fundo), #e0e0e0); /* Gradiente suave */
+    color: var(--cor-texto);
+}
+
+/* Estilo para o botão */
+.botao {
+    display: inline-block;
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px; /* Borda mais arredondada */
+    margin-top: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.redes-sociais{
+    
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px; /* Borda mais arredondada */
+    margin-top: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    align-items: center;
+    
+}
+
+/*-----------------------------------ANIMAÇÃO NO NOME---------------------------------------*/
+#NAME-HOME {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #0061e0; /* cursor */
+    vertical-align: bottom;
+    width: 0ch; /* começa escondido */
+
+    animation: typing 1.9s steps(18, end) infinite alternate,
+               blink 0.7s step-end infinite;
+
+        
+            
+              
+  }
+
+  /* Digita e apaga */
+  @keyframes typing {
+    from { width: 0ch; }
+    to { width: 19ch; } /* número de caracteres do nome */
+  }
+
+  /* Cursor piscando */
+  @keyframes blink {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: #0061e0; }
+    
+  }
+  /*-----------------------------------ANIMAÇÃO NO NOME---------------------------------------*/
+
+
+  .sobre-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 70px;
+    background: #002763;
+
+  }
+  
+  .sobre-card {
+    background: rgba(0, 71, 129, 0.363);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    padding: 40px;
+    text-align: justify;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .sobre-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 35, 82, 0.733);
+    
+  }
+  
+  .sobre-card h2 {
+    text-align: center;
+    font-size: 2em;
+    color: #222;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  
+  .sobre-card h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: #0078ff;
+    margin: 10px auto 0;
+    border-radius: 2px;
+  }
+  
+  .sobre-mim {
+    color: #5f5f5f;
+    line-height: 1.7;
+    font-size: 1rem;
+  }
+
+.redes-sociais:hover{
+    background-color: #2980b9; /* Cor um pouco mais escura */
+    transform: translateY(-8px); /* Animação ao passar o mouse */
+}
+
+
+
+.botao:hover {
+    background-color: #2980b9; /* Cor um pouco mais escura */
+    transform: translateY(-8px); /* Animação ao passar o mouse */
+}
+
+/* Estilo para a Seção Skills */
+#skills {
+    background-color: #ecf0f1; /* Cinza mais claro */
+}
+
+.lista-skills ul {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-wrap: wrap; /* Permite que os itens quebrem a linha */
+    justify-content: center;
+    gap: 15px; /* Espaçamento entre os itens */
+}
+
+.lista-skills li {
+    background-color: white;
+    padding: 18px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-weight: 600;
+    font-size: 1.1em;
+    min-width: 180px; /* Largura mínima para os itens */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.lista-skills li:hover {
+    transform: translateY(-5px) scale(1.03); /* Animação ao passar o mouse */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* --- ESTILOS DA SEÇÃO DE CERTIFICADOS --- */
+#certificados {
+    background-color: rgba(255, 255, 255, 0.781);
+    padding-top: 80px; /* Ajusta o padding para a nova seção */
+    padding-bottom: 80px;
+}
+
+.galeria-certificados {
+    display: grid; /* Grid para organizar os certificados */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsivo */
+    gap: 30px; /* Espaço entre os certificados */
+    max-width: 1200px;
+    margin-top: 40px;
+}
+
+.certificado-item {
+    background-color: #ffffff2a;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden; /* Garante que a imagem não saia dos limites */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.certificado-item:hover {
+    transform: translateY(-8px) scale(1.02); /* Eleva e aumenta um pouco ao passar o mouse */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.certificado-item img {
+    max-width: 100%;
+    height: 200px; /* Altura fixa para as miniaturas */
+    object-fit: cover; /* Corta a imagem para preencher o espaço */
+    border-bottom: 1px solid #eee;
+    margin-bottom: 15px;
+    display: block; /* Remove espaço extra abaixo da imagem */
+    width: 100%; /* Garante que a imagem preencha a largura */
+}
+
+.certificado-item h3 {
+    color: var(--cor-secundaria);
+    font-size: 1.3em;
+    margin-bottom: 8px;
+}
+
+.certificado-item p {
+    font-size: 0.9em;
+    color: #004b91;
+    margin-bottom: 0;
+}
+
+/* --- ANIMAÇÕES (keyframes) --- */
+
+/* Animação de entrada suave (fade-in e slide-up) */
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animacao-entrada {
+    opacity: 0; /* Começa invisível */
+    animation: fadeInSlideUp 0.8s ease-out forwards; /* Aplica a animação */
+}
+
+/* Atrasos para os itens aparecerem sequencialmente (opcional, mas legal) */
+.galeria-certificados .certificado-item:nth-child(1) { animation-delay: 0.1s; }
+.galeria-certificados .certificado-item:nth-child(2) { animation-delay: 0.2s; }
+.galeria-certificados .certificado-item:nth-child(3) { animation-delay: 0.3s; }
+.galeria-certificados .certificado-item:nth-child(4) { animation-delay: 0.4s; }
+.galeria-certificados .certificado-item:nth-child(5) { animation-delay: 0.5s; }
+/* Adicione mais se tiver mais certificados */
+
+/* Estilo do Rodapé */
+footer {
+    background-color: var(--cor-principal);
+    color: white;
+    text-align: center;
+    padding: 25px 800px;
+    font-size: 0.95rem;
+    box-shadow: 0 -2px 5px rgba(255, 144, 144, 0.1);
+}
+
+.espaco{
+    padding: 90px;
+}
+
+/* MEDIA QUERIES para Responsividade (melhora a visualização em telas menores) */
+@media (max-width: 768px) {
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    h1 {
+        font-size: 2.8em;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .secao {
+        padding: 80px 15px;
+    }
+
+    .galeria-certificados {
+        grid-template-columns: 1fr; /* Uma coluna em telas pequenas */
+        max-width: 350px; /* Limita a largura para melhor visualização */
+    }
+
+    .certificado-item img {
+        height: auto; /* Altura automática em telas menores */
+    }
+}
+
+@media (max-width: 480px) {
+    nav ul li a {
+        font-size: 0.9em;
+    }
+
+    h1 {
+        font-size: 2.2em;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .secao p {
+        font-size: 1em;
+    }
+
+    .lista-skills li {
+        font-size: 1em;
+        min-width: unset; /* Remove largura mínima */
+        width: 100%; /* Ocupa a largura total */
+    }
+}
+/*animação de rolando a pagina*/
+@keyframes fadePop {
+    0% {
+      opacity: 0;
+      transform: scale(0.95) translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  
+  .animar-secao {
+    animation: fadePop 0.9s ease forwards;
+  }
+
+  /* Animação suave do gradiente */
+@keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Efeito de "luzes flutuantes" sutis (opcional) */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 15% 25%, rgba(255,255,255,0.05) 0%, transparent 70%),
+                radial-gradient(circle at 85% 75%, rgba(255,255,255,0.07) 0%, transparent 70%);
+    z-index: -1;
+    animation: lightsMove 20s ease-in-out infinite alternate;
+}
+
+/* --- ESTILOS DO CARROSSEL DE DESIGNS --- */
+
+#galeria-design h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.galeria-designs {
+    /* Ocupa os 90% da tela, como solicitado */
+    max-width: 90%; 
+    margin: 0 auto; 
+    padding: 0 20px;
+    
+    display: flex; /* Alinha os itens lado a lado */
+    overflow-x: scroll; /* Permite a rolagem horizontal */
+    scroll-snap-type: x mandatory; /* Garante que pare em cada item */
+    -webkit-overflow-scrolling: touch; /* Melhor rolagem em iOS */
+    scroll-behavior: smooth; /* Rolagem suave via JS */
+    
+    /* Esconde a barra de rolagem padrão (opcional, mas recomendado) */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE e Edge */
+}
+
+/* Esconde a barra de rolagem em Chrome, Safari e Opera */
+.galeria-designs::-webkit-scrollbar {
+    display: none;
+}
+
+.design-item {
+    /* Define o item para ocupar a largura desejada na área visível */
+    flex: 0 0 32%; /* Exibe aproximadamente 3 itens por vez na tela */
+    margin-right: 20px; /* Espaço entre os itens */
+    
+    /* Configura o ponto de "snap" do scroll */
+    scroll-snap-align: start; 
+    
+    /* Mantém os estilos visuais */
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden; 
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    text-align: center;
+}
+
+.design-item:hover {
+    transform: none; /* Remove o efeito de elevação no hover para carrossel */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.design-item img {
+    width: 100%;
+    height: 600px; /* Aumentei um pouco a altura para design */
+    display: block;
+    object-fit: cover; 
+    border-bottom: 1px solid #eee;
+}
+
+/* Estilos para mobile: mostra apenas 1 item por vez */
+@media (max-width: 768px) {
+    .design-item {
+        flex: 0 0 95%; /* Mostra um item de cada vez com 5% de margem */
+        margin-right: 15px;
+    }
+}
+
+.calculadora{
+
+    object-fit: cover; /* MUITO IMPORTANTE: Garante que a imagem preencha o espaço sem distorcer, cortando as bordas se necessário */
+    border-radius: 5px; /* Adiciona cantos arredondados, se desejar */
+    max-width: 400px;
+    max-height: 800px;
+
+    
+}
+
+/* Seção de Álbum */
+#album {
+    padding: 80px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+#album h2 {
+    font-size: 2em;
+    margin-bottom: 40px;
+    color: var(--cor-secundaria);
+    position: relative;
+}
+
+#album h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--cor-principal);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Grid da Galeria */
+.galeria-album {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Itens do Álbum */
+.foto-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.foto-item:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.foto-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Vídeos */
+.foto-item video {
+    width: 100%;
+    height: 200px; /* mesma altura das imagens */
+    object-fit: cover; /* mantém proporção e preenche o espaço */
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.foto-item video:hover {
+    transform: scale(1.05);
+}
+
+/* Responsividade para tablets */
+@media (max-width: 768px) {
+    .foto-item img,
+    .foto-item video {
+        height: 180px;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 480px) {
+    .foto-item img,
+    .foto-item video {
+        height: 150px;
+    }
+}
+
+
+.curriculo{
+    display: flex;
+    justify-content: center;
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    align-items: center;
+}
